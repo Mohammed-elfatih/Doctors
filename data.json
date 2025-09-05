@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Dr. Ahmed Mohamed",
+    "specialty": "Cardiology",
+    "city": "Khartoum",
+    "workplace": "Khartoum Heart Center",
+    "location": "https://maps.google.com/?q=Khartoum+Heart+Center",
+    "schedule": "Mon-Fri 9AM-4PM",
+    "note": "Experienced in pediatric cardiology."
+  },
+  {
+    "name": "Dr. Fatima Ali",
+    "specialty": "Cardiology",
+    "city": "Omdurman",
+    "workplace": "Omdurman Cardiac Clinic",
+    "location": "https://maps.google.com/?q=Omdurman+Cardiac+Clinic",
+    "schedule": "Tue-Sat 10AM-3PM",
+    "note": "Specialist in heart failure management."
+  }
+]

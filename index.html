@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudanese Doctors</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>Sudanese Doctors</h1>
+  </header>
+
+  <section class="filters">
+    <input type="text" id="searchName" placeholder="Search by name">
+    <select id="filterSpecialty">
+      <option value="">All Specialties</option>
+    </select>
+    <select id="filterCity">
+      <option value="">All Cities</option>
+    </select>
+  </section>
+
+  <hr>
+
+  <section class="doctors-names">
+    <!-- List of doctor names -->
+    <ul id="doctorsList"></ul>
+  </section>
+
+  <hr>
+
+  <section class="doctor-details" id="doctorDetails">
+    <!-- Selected doctor details appear here -->
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
